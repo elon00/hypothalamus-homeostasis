@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hypothalamus_homeostasis_reentrancy_blocked
+#print axioms hypothalamus_homeostasis_underpaid_rejected
+#print axioms hypothalamus_homeostasis_zero_owner_rejected
+#print axioms hypothalamus_homeostasis_mint_preserves_cap
+#print axioms hypothalamus_homeostasis_mint_conserves_supply_diff
+end LeanVerify
